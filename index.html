@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Fermal Studio</title>
+  <link rel="icon" href="fermal-studio-logo-full.png" type="image/png">
   <style>
     :root {
       --bg: #f6f7fa;
@@ -38,20 +39,25 @@
       margin-bottom: 36px;
     }
 
-    .logo-mark {
+    .logo-wrap {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 56px;
-      height: 56px;
-      border-radius: 14px;
-      background: var(--navy);
-      color: var(--gold);
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 30px;
-      font-weight: bold;
+      width: 96px;
+      height: 96px;
+      border-radius: 22px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      box-shadow: 0 6px 18px rgba(22, 36, 61, 0.08);
       margin-bottom: 16px;
-      box-shadow: 0 6px 18px rgba(22, 36, 61, 0.14);
+      overflow: hidden;
+    }
+
+    .logo-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
     }
 
     h1 {
@@ -157,7 +163,9 @@
 <body>
   <div class="container">
     <header>
-      <div class="logo-mark">F</div>
+      <div class="logo-wrap">
+        <img class="logo-img" src="fermal-studio-logo-full.png" alt="Fermal Studio">
+      </div>
       <h1>Fermal Studio</h1>
       <p class="subtitle">日々の暮らしや作業を心地よく整えるAndroidアプリを開発しています。</p>
     </header>
